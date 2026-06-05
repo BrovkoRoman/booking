@@ -95,7 +95,7 @@ java -jar target/booking-0.0.1-SNAPSHOT.jar
 
 ## Swagger UI
 
-Откройте http://localhost:8080/swagger-ui.html для интерактивной документации API.
+Откройте http://localhost:8080/swagger-ui/index.html для интерактивной документации API.
 
 ## Аутентификация
 
