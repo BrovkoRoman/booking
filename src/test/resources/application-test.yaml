@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: booking
+  datasource:
+    url: jdbc:h2:mem:testdb
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: 
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: false
+  h2:
+    console:
+      enabled: true
+  rabbitmq:
+    enabled: false
+
+jwt:
+  secret: Y2hhbmdlLXRoaXMtdG8tYS1sb25nLXNlY3VyZS1zZWNyZXQta2V5LWluLXByb2R1Y3Rpb24=
+  expiration: 86400000
+
+logging:
+  level:
+    com.brovko.booking: DEBUG
